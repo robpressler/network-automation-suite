@@ -1,0 +1,1 @@
+(admin,password)(admin,swpassword)(admin,admin)(admin,12345678)

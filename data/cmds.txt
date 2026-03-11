@@ -1,0 +1,1 @@
+get system status,get sys arp,diag ip addr list

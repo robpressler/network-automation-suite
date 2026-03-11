@@ -1,0 +1,12 @@
+--- Result for 172.16.1.5 (Cisco C9200) ---
+Generated at: 2026-03-10 14:02:10
+
+# show version
+Cisco IOS XE Software, Version 17.06.03
+Switch Ports Model              SW Version        Mode
+------ ----- -----              ----------        ----
+* 1 28    C9200L-24T-4G      17.06.03          INSTALL
+
+# show ip interface brief
+Interface              IP-Address      OK? Method Status                Protocol
+Vlan1                  172.16.1.5      YES NVRAM  up                    up

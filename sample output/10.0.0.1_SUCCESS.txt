@@ -1,0 +1,11 @@
+--- Result for 10.0.0.1 (FortiGate 60F) ---
+Generated at: 2026-03-10 14:00:05
+
+# get system status
+Version: FortiOS v7.2.4 build1396 (GA)
+Serial-Number: FGT60FTKXXXXXXXX
+Operation Mode: NAT
+
+# get system interface
+name: wan1, mode: dhcp, status: up
+name: lan, mode: static, ip: 10.0.0.1 255.255.255.0, status: up
