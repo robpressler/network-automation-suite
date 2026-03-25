@@ -1,6 +1,7 @@
 IP,Status,User,Pass,Error
-10.0.0.1,SUCCESS,admin,Pass123,
-10.0.0.2,FAILED,N/A,N/A,Authentication Failed (All Creds Exhausted)
-10.0.0.3,FAILED,admin,Pass123,Connection Timeout (Check Routing/Firewall)
-10.0.0.4,FAILED,admin,Pass123,SSH Service Disabled (Connection Refused)
-172.16.1.5,SUCCESS,engineer,Backup456,
+10.0.10.1,SUCCESS,admin,Pass123,
+10.0.10.2,SUCCESS,admin,Pass123,
+10.0.10.50,SUCCESS,admin,Pass123,
+10.0.10.51,FAILED,N/A,N/A,Authentication Failed (All Creds Exhausted)
+10.1.10.1,SUCCESS,admin,Pass123,
+10.1.10.50,FAILED,admin,Pass123,Connection Timeout (Check Routing/Firewall)

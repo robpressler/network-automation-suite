@@ -1,0 +1,150 @@
+Device: SSH@HQ-CORE-01
+IP: 10.0.10.1
+
+===== show version =====
+
+  Copyright (c) Ruckus Networks, Inc. All rights reserved.
+    UNIT 1: compiled on Jan 16 2025 at 22:42:45 labeled as SPS08095r
+      (31457280 bytes) from Primary SPS08095r.bin (UFI)
+        SW: Version 08.0.95rT211
+      Compressed Primary Boot Code size = 786944, Version:10.1.27T215 (spz10127)
+       Compiled on Thu Jan 16 02:52:41 2025
+
+  HW: Stackable ICX7750-48F
+==========================================================================
+UNIT 1: SL 1: ICX7750-48XGF 48-port Management Module
+      Serial  #:FWZ001001A
+      Software Package: BASE_SOFT_PACKAGE
+      Current License: l3-prem-2X100G
+      P-ASIC  0: type B960, rev 01  Chip BCM56960_A0
+==========================================================================
+UNIT 2: SL 1: ICX7750-48XGF 48-port Management Module
+      Serial  #:FWZ001002B
+      Software Package: BASE_SOFT_PACKAGE
+      Current License: l3-prem-2X100G
+      P-ASIC  0: type B960, rev 01  Chip BCM56960_A0
+==========================================================================
+ 1000 MHz ARM processor ARMv7 88 MHz bus
+    8 MB boot flash memory
+    2 GB code flash memory
+    4 GB DRAM
+STACKID 1  system uptime is 341 day(s) 4 hour(s) 12 minute(s) 33 second(s)
+The system started at 08:00:00 Mountain Mon Jan 01 2025
+
+The system : started=warm start   reloaded=by "reload"
+
+===== show interface brief =====
+
+Port       Link    State   Dupl Speed Trunk Tag Pvid Pri MAC             Name
+1/1/1      Down    None    None None  None  Yes 20   0   aabb.cc01.1101
+1/1/2      Down    None    None None  None  Yes 20   0   aabb.cc01.1102
+1/2/2      Up      Forward Full 10G   None  Yes 10   0   aabb.cc01.1202
+1/2/3      Up      Forward Full 10G   None  Yes 10   0   aabb.cc01.1203
+1/2/5      Up      Forward Full 10G   None  Yes 10   0   aabb.cc01.1205
+1/2/6      Up      Forward Full 10G   None  Yes 10   0   aabb.cc01.1206
+2/2/1      Up      Forward Full 10G   None  Yes 10   0   aabb.cc01.2201
+2/2/2      Up      Forward Full 10G   None  Yes 10   0   aabb.cc01.2202
+2/2/3      Up      Forward Full 10G   None  Yes 10   0   aabb.cc01.2203
+
+===== show ip address =====
+
+        IP Address       Type      Lease Time
+     10.0.10.1          Static
+
+===== show arp =====
+
+Total number of ARP entries: 7
+Entries in default routing instance:
+No.   IP Address       MAC Address    Type     Age Port               Status
+1     10.1.10.1        aabb.cc08.1201 Dynamic  0    1/2/5              Valid
+2     10.2.10.1        aabb.cc14.1201 Dynamic  0    1/2/6              Valid
+3     10.3.10.1        aabb.cc20.1201 Dynamic  0    2/2/1              Valid
+4     10.4.10.1        aabb.cc25.1201 Dynamic  0    2/2/2              Valid
+5     10.5.10.1        aabb.cc28.1201 Dynamic  0    2/2/3              Valid
+6     10.0.10.2        aabb.cc02.1201 Dynamic  0    1/2/2              Valid
+7     10.0.10.50       aabb.cc03.1201 Dynamic  0    1/2/3              Valid
+
+===== show lldp neighbors =====
+
+Lcl Port Chassis ID      Port ID         Port Description              System Name
+1/2/5    aabb.cc08.0000  aabb.cc08.1201  10GigabitEthernet1/2/1        DGN-MDF-CORE-01
+1/2/6    aabb.cc14.0000  aabb.cc14.1201  10GigabitEthernet1/2/1        CSN-MDF-CORE-01
+2/2/1    aabb.cc20.0000  aabb.cc20.1201  10GigabitEthernet1/2/1        SKW-MDF-CORE-01
+2/2/2    aabb.cc25.0000  aabb.cc25.1201  10GigabitEthernet1/2/1        BST-MDF-CORE-01
+2/2/3    aabb.cc28.0000  aabb.cc28.1201  10GigabitEthernet1/2/1        DDV-MDF-CORE-01
+1/2/2    aabb.cc02.0000  aabb.cc02.1201  10GigabitEthernet1/2/1        HQ-CORE-02
+1/2/3    aabb.cc03.0000  aabb.cc03.1201  10GigabitEthernet1/2/1        HQ-IDF-A-01
+
+===== show lldp neighbors detail =====
+
+Local port: 1/2/5
+  Neighbor: aabb.cc08.1201, TTL 115 seconds
+    + Chassis ID (MAC address): aabb.cc08.0000
+    + Port ID (MAC address): aabb.cc08.1201
+    + System name: DGN-MDF-CORE-01
+    + System description  : "Ruckus ICX ICX7750-48F"
+    + Management address (IPv4): 10.1.10.1
+    + Port description    : "10GigabitEthernet1/2/1"
+Local port: 1/2/2
+  Neighbor: aabb.cc02.1201, TTL 115 seconds
+    + Chassis ID (MAC address): aabb.cc02.0000
+    + Port ID (MAC address): aabb.cc02.1201
+    + System name: HQ-CORE-02
+    + System description  : "Ruckus ICX ICX7750-48F"
+    + Management address (IPv4): 10.0.10.2
+    + Port description    : "10GigabitEthernet1/2/1"
+
+===== show vlan =====
+
+Total PORT-VLAN entries: 8
+PORT-VLAN 10, Name MGMT, Priority Level0, Priority Force0, Creation Type STATIC
+ Tagged Ports:  (U1/M2) 2 3 5 6 (U2/M2) 1 2 3
+ management-vlan
+PORT-VLAN 20, Name CORP, Priority Level0, Priority Force0, Creation Type STATIC
+PORT-VLAN 30, Name GUEST, Priority Level0, Priority Force0, Creation Type STATIC
+PORT-VLAN 40, Name VOICE, Priority Level0, Priority Force0, Creation Type STATIC
+PORT-VLAN 50, Name CAMERAS, Priority Level0, Priority Force0, Creation Type STATIC
+PORT-VLAN 60, Name IOT, Priority Level0, Priority Force0, Creation Type STATIC
+PORT-VLAN 666, Name BLACKHOLE, Priority Level0, Priority Force0, Creation Type STATIC
+
+===== show running-config =====
+
+!
+ver 08.0.95rT211
+!
+hostname HQ-CORE-01
+!
+ip routing
+ip route 0.0.0.0 0.0.0.0 10.0.10.254
+!
+vlan 10 name MGMT
+ management-vlan
+!
+vlan 20 name CORP
+!
+vlan 30 name GUEST
+!
+vlan 40 name VOICE
+!
+vlan 50 name CAMERAS
+!
+vlan 60 name IOT
+!
+vlan 666 name BLACKHOLE
+!
+end
+
+===== show media =====
+
+Port 1/2/5:  Type : 10GE LR SFP+
+Port 1/2/6:  Type : 10GE LR SFP+
+Port 2/2/1:  Type : 10GE LR SFP+
+Port 2/2/2:  Type : 10GE LR SFP+
+Port 2/2/3:  Type : 10GE LR SFP+
+Port 1/2/2:  Type : 10GE SR SFP+
+Port 1/2/3:  Type : 10GE SR SFP+
+
+===== show inline power =====
+
+Total is 0 mWatts
+Current Free is 0 mWatts
